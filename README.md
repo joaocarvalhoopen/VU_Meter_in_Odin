@@ -24,7 +24,7 @@ make
 
 ## References
 
-- Wikipedia VU Meter
+- Wikipedia VU Meter <br>
   [https://en.wikipedia.org/wiki/VU_meter](https://en.wikipedia.org/wiki/VU_meter)
 
 ## License
